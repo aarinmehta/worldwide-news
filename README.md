@@ -1,5 +1,8 @@
 # WorldWide News
-A web application that allows users to click on any country in the world and take a look at the most popular news articles from that country. Users can change various relevancy parameters to configure the different types of news they are interested in seeing. All news articles are sourced from the GDELT 2.0 API.
+
+> This was a collaborative group project.
+
+A full-stack web application that lets users explore the most popular news articles from any country in the world. Click any country on an interactive 3D globe, adjust relevancy parameters to filter by topic and scoring, and browse sourced articles pulled live from the GDELT 2.0 API. Built with a Python/FastAPI backend, PostgreSQL database, and a React frontend with Leaflet-based globe rendering.
 
 ## Installation and Running
 
